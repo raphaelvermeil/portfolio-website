@@ -31,8 +31,18 @@ NeuralNetwork:
 quicklink:
   title: QuickLink
   blurb: >-
-    A URL shortener in Spring Boot. Base62 short codes, and click counts held in memory and
-    flushed to the database in the background rather than written on every hit.
+    A horizontally scaled URL shortener and async media pipeline: three Spring Boot instances
+    behind a load balancer written from scratch, Redis caching and rate limiting, and a queue
+    worker with retries and a dead-letter queue. Deployed on Azure and AWS.
+  featured: true
+
+heatmesh:
+  title: HeatMesh
+  blurb: >-
+    A real-time 3D renderer in C++ and OpenGL, built without an engine, that simulates heat
+    diffusing across arbitrary meshes — a cotangent Laplacian solved as a 36k × 36k sparse
+    system every frame, with ray-triangle mouse picking.
+  featured: true
 
 mern-chat-app:
   title: MERN Chat
@@ -55,8 +65,9 @@ GearMeUp:
 enggames-partners:
   title: Eng Games Partners
   blurb: >-
-    A sponsorship tracker for the Engineering Games: companies, contacts and outreach campaigns
-    behind a login. Next.js.
+    A sponsorship outreach platform used to contact 100+ prospective partners for the McGill
+    Engineering Games, with AI-written pitch emails, bulk sending, and delivery tracked through
+    signed webhooks. Next.js on Supabase with row-level security.
 
 ecse-211-robot:
   title: ECSE 211 Robot

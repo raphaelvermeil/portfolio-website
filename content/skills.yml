@@ -1,8 +1,6 @@
 - group: Languages
-  items: [TypeScript, JavaScript, Java, Python, C, SQL]
-- group: Web
-  items: [React, Node.js, Express, Socket.io]
-- group: Data & ML
-  items: [NumPy, pandas, Jupyter]
-- group: Tools
-  items: [Git, Linux, Docker, VS Code]
+  items: [Java, Python, C++, C, C#, TypeScript, JavaScript, SQL]
+- group: Backend & Cloud
+  items: [Spring Boot, PostgreSQL, Redis, RabbitMQ, AWS (S3, SQS), Azure, Terraform, Docker, DuckDB, Dagster]
+- group: Tools & Frameworks
+  items: [Git, Linux/Unix, JUnit, Testcontainers, React, Next.js, Node.js, OpenGL, CMake, NumPy]

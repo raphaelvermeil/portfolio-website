@@ -1,16 +1,28 @@
-- title: Software Engineer Intern
+- title: General Manager
+  org: The Factory · Electronics Lab
+  dates: Jan 2026 – Present
+
+- title: VP Competition
+  org: McGill Engineering Competition (Eng Games)
+  dates: Jan 2026 – Present
+
+- title: Software Engineering Intern
   org: Opteo · Internship
   dates: May 2026 – Aug 2026
   location: London, United Kingdom · Hybrid
   detail: >-
-    Built AI tooling by implementing Model Context Protocol (MCP) tools for internal
-    Fin/Intercom assistants, enabling LLM-powered customer support agents to retrieve
-    and act on operational account data.
+    Built Model Context Protocol (MCP) tools for internal Fin/Intercom assistants, letting
+    LLM-powered support agents retrieve and act on operational account data. Engineered a
+    research data platform on DuckDB and Dagster with self-healing pipelines over 200,000+
+    advertising accounts and 3+ years of campaign history. Developed forecasting pipelines in
+    Python with Prophet and gradient boosting to predict account performance and score account
+    health across Microsoft and Google Ads.
 
 - title: Programming Teacher
   org: Studio XP · Contract, part-time
   dates: Nov 2020 – Feb 2024
   location: Montreal, Quebec, Canada · Hybrid
   detail: >-
-    Taught 130 students video game programming in Unity (C#) and Minecraft modding
-    (Java) in group online classes.
+    Taught 130+ students object-oriented programming, software architecture fundamentals and
+    game development in C#, Java and Unity, mentoring them through design, debugging and code
+    review over 3+ years.
